@@ -1,0 +1,9 @@
+# Tested with Python 3.12 (works on 3.9+). Versions below are minimums; the tested versions are in comments.
+numpy>=1.24          # tested 2.5.4
+pandas>=2.0          # tested 3.0.6
+scipy>=1.10          # tested 1.18.1
+scikit-learn>=1.2    # tested 1.9.1  (OneHotEncoder(sparse_output=...) needs >= 1.2)
+lightgbm>=4.0        # tested 4.7.0  (optional: falls back to HistGradientBoosting)
+doubleml>=0.9        # tested 0.11.5 (optional: falls back to cross-fitted AIPW)
+streamlit>=1.35      # tested 1.68.0
+plotly>=5.18         # tested 7.2.0
